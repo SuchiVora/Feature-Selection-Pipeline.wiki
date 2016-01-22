@@ -29,7 +29,7 @@ Where 1- Mary, 2 - very, 3 - happy and so on are the features mapped to numbers 
 
 All the datasets considered in the study are represented in the above-mentioned binary feature vector format.
 
-##C.cInstallation:
+##C.Installation:
 1. Download the FSP jar from the github repository and store it in a folder in desired location. 
 2. Create two folders namely /data and /results in the same location as the jar file.
 3. Store the dataset csv file in the /data folder.
@@ -52,7 +52,9 @@ For each feature selection algorithm applied to the dataset namely two files are
 
 ![](https://github.com/SuchiVora/Feature-Selection-Pipeline/blob/master/images/screenshot0.png)
 
-Enter the number of whichever feature selection algorithm one would like to run on the dataset. E.g. if one would like to run Information Gain score algorithm, enter 2 and press the enter key.
+Enter the number of whichever feature selection algorithm one would like to run on the dataset.
+
+E.g. if one would like to run Information Gain score algorithm, enter 2 and press the enter key.
 
 Once the feature selection phase is completed, FSP prompts the user to select the number of optimal features to be passed to the classification phase as seen in figure 12. In the classification phase, FSP by default runs the classifiers such as SVM, NB, Random Forest, J4.8, KNN on the dataset. For the classification phase, the classifiers uses the optimal features returned by the feature selection algorithm for the given dataset. FSP provides performance measurements such as accuracy, precision, recall and F-measure for each classifier. These performance measures are shown as output on the command line interface as well as written to an output file stored in the /results folder. All the performance measures for each classifier are reported using 10-fold cross validation.
 
