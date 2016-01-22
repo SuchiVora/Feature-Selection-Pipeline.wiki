@@ -1,4 +1,4 @@
-Welcome to the Feature-Selection-Pipeline wiki!
+#Welcome to the Feature-Selection-Pipeline wiki!
 ##A. Requirements: 
 In order to run FSP, the following packages are required: Java 1.7+, Python 2.7, SciPy and Scikit Learn. 
 ##B. Dataset Format:
